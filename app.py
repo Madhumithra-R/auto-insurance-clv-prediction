@@ -8,9 +8,22 @@ import pandas as pd
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
-model = joblib.load("best_model.joblib")
-scaler = joblib.load("scaler.joblib")
-feature_columns = joblib.load("feature_columns.joblib")
+
+
+def load_artifacts():
+    return (joblib.load("best_model.joblib"),
+            joblib.load("scaler.joblib"),
+            joblib.load("feature_columns.joblib"))
+
+
+try:
+    model, scaler, feature_columns = load_artifacts()
+except Exception:
+    # Model files missing or saved with a different scikit-learn version:
+    # retrain with the installed version, then load.
+    import train
+    train.main()
+    model, scaler, feature_columns = load_artifacts()
 
 REQUIRED_FIELDS = [
     "State", "Response", "Coverage", "Education", "EmploymentStatus", "Gender",
