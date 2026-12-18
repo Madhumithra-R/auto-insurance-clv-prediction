@@ -1,0 +1,23 @@
+{
+  "State": "Washington",
+  "Response": "No",
+  "Coverage": "Basic",
+  "Education": "Bachelor",
+  "EmploymentStatus": "Employed",
+  "Gender": "F",
+  "Income": 56274,
+  "Location Code": "Suburban",
+  "Marital Status": "Married",
+  "Monthly Premium Auto": 69,
+  "Months Since Last Claim": 32,
+  "Months Since Policy Inception": 5,
+  "Number of Open Complaints": 0,
+  "Number of Policies": 1,
+  "Policy Type": "Corporate Auto",
+  "Policy": "Corporate L3",
+  "Renew Offer Type": "Offer1",
+  "Sales Channel": "Agent",
+  "Total Claim Amount": 384.81,
+  "Vehicle Class": "Two-Door Car",
+  "Vehicle Size": "Medsize"
+}
